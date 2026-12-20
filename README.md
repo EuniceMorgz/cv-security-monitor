@@ -1,3 +1,16 @@
+EDITED: 
+# FINAL PROJECT: YOLOv8 People and Ladders Detection
+
+## Final Project: YOLOv8 People and Ladders Detection (CSC 126)
+
+- Notebook: `CSC126_Final_Project_YOLOv8_People_and_Ladders_Image_Dataset.ipynb`
+- Weights: `best.pt` (YOLOv8s, trained for 30 epochs)
+- Dataset: People and Ladders (Roboflow Universe), classes: Ladder, Person
+- Preprocessing: Auto-Orient, Resize 640x640. Augmentation: horizontal flip, rotation ±10°, brightness ±20%
+- Results (validation): precision 0.965, recall 0.922, mAP50 0.960, mAP50-95 0.812, about 5.5 ms inference per image
+- Group members: Morgadez, Eunice A., Salazar, Kimberlee Kate V.
+
+
 # Motion-Triggered Security Monitor with Multi-Object Tracking
 
 CSC 126 Graphics and Visual Computing - Midterm Project
