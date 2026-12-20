@@ -1,5 +1,5 @@
 EDITED: 
-# FINAL PROJECT: YOLOv8 People and Ladders Detection
+FINAL PROJECT: YOLOv8 People and Ladders Detection
 
 ## Final Project: YOLOv8 People and Ladders Detection (CSC 126)
 
